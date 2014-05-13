@@ -12,3 +12,8 @@ _quantity_:  Number of these bins available.  -1 indicates an infinite supply
 
 _size{n}_ : The dimensions of the bin
 
+## Define Items
+
+_Example_:  -i 0:ft:0:1:1x1x1
+
+_Format_:  {id}:{dim_unit}:{constraint}:{quantity}:{size1}x{size2}x{size3}
