@@ -2,7 +2,7 @@
 
 _Example_:  -b 0:ft:1:5x5x5
 
-_Format_:  {id}::{dim_unit}:{quantity}:{size1}x{size2}x{size3}
+_Format_:  {id}:{dim_unit}:{quantity}:{size1}x{size2}x{size3}
 
 _id_:  User identification code
 
