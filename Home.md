@@ -17,3 +17,79 @@ _size{n}_ : The dimensions of the bin
 _Example_:  -i 0:ft:0:1:1x1x1
 
 _Format_:  {id}:{dim_unit}:{constraint}:{quantity}:{size1}x{size2}x{size3}
+
+## Output
+
+_Command Line_: packit4me2 -b 0:ft:1:3x3 -i a:ft:0:4:1x2 -s b
+
+_Output_:
+
+<pre>
+[
+  {
+    "bin_size": "3 x 3",
+    "userid": "0",
+    "progid": "0",
+    "size_1": 3,
+    "size_2": 3,
+    "items_count": 4,
+    "rems_count": 1,
+    "bin_perc_used": 0.888889,
+    "rem_perc_avail": 0.111111,
+    "total_size": 9,
+    "items": [
+      {
+        "item_size": "1 x 2",
+        "user_id": "a",
+        "prog_id": "1",
+        "size_1": 1,
+        "size_2": 2,
+        "constraints": 0,
+        "bin": 0,
+        "W": 0,
+        "H": 0
+      },
+      {
+        "item_size": "1 x 2",
+        "user_id": "a",
+        "prog_id": "3",
+        "size_1": 1,
+        "size_2": 2,
+        "constraints": 0,
+        "bin": 0,
+        "W": 2,
+        "H": 0
+      },
+      {
+        "item_size": "1 x 2",
+        "user_id": "a",
+        "prog_id": "2",
+        "size_1": 1,
+        "size_2": 2,
+        "constraints": 0,
+        "bin": 0,
+        "W": 0,
+        "H": 1
+      },
+      {
+        "item_size": "1 x 2",
+        "user_id": "a",
+        "prog_id": "4",
+        "size_1": 1,
+        "size_2": 2,
+        "constraints": 0,
+        "bin": 0,
+        "W": 0,
+        "H": 2
+      }
+    ],
+    "rems": [
+      {
+        "rem_size": "1 x 1",
+        "size_1": 1,
+        "size_2": 1
+      }
+    ]
+  }
+]
+</pre>
