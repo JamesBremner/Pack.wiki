@@ -40,21 +40,17 @@ _Output_:
     "items": [
       {
         "item_size": "1 x 2",
-        "user_id": "a",
-        "prog_id": "1",
-        "size_1": 1,
-        "size_2": 2,
+        "user_id": "a",                                /// User assigned ID
+        "prog_id": "1",                                /// Program assigned unique ID
         "constraints": 0,
-        "bin": 0,
-        "W": 0,
-        "H": 0
+        "bin": 0,                                      /// bin program ID where this item was packed
+        "W": 0,                                        /// location of item in bin, width
+        "H": 0                                         /// location of item in bin, height
       },
       {
         "item_size": "1 x 2",
         "user_id": "a",
         "prog_id": "3",
-        "size_1": 1,
-        "size_2": 2,
         "constraints": 0,
         "bin": 0,
         "W": 2,
@@ -64,8 +60,6 @@ _Output_:
         "item_size": "1 x 2",
         "user_id": "a",
         "prog_id": "2",
-        "size_1": 1,
-        "size_2": 2,
         "constraints": 0,
         "bin": 0,
         "W": 0,
@@ -75,8 +69,6 @@ _Output_:
         "item_size": "1 x 2",
         "user_id": "a",
         "prog_id": "4",
-        "size_1": 1,
-        "size_2": 2,
         "constraints": 0,
         "bin": 0,
         "W": 0,
