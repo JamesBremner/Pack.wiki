@@ -1,8 +1,8 @@
 ## Define Bins
 
-_Example_:  -b 0:ft:1:5x5x5
+_Example_:  -b 0:ft:1:5x5x5:1
 
-_Format_:  {id}:{dim_unit}:{quantity}:{size1}x{size2}x{size3}
+_Format_:  {id}:{dim_unit}:{quantity}:{size1}x{size2}x{size3}:{weight}
 
 _id_:  User identification code
 
@@ -12,11 +12,13 @@ _quantity_:  Number of these bins available.  -1 indicates an infinite supply
 
 _size{n}_ : The dimensions of the bin
 
+_weight_  : The maximum weight of items the bin can hold.  0 indicates weight of items will be ignored.  All weights in the same unit
+
 ## Define Items
 
-_Example_:  -i 0:ft:0:1:1x1x1
+_Example_:  -i 0:ft:0:1:1x1x1:1
 
-_Format_:  {id}:{dim_unit}:{constraint}:{quantity}:{size1}x{size2}x{size3}
+_Format_:  {id}:{dim_unit}:{constraint}:{quantity}:{size1}x{size2}x{size3}:{weight}
 
 ## Output
 
