@@ -20,6 +20,24 @@ _Example_:  -i 0:ft:0:1:1x1x1:1
 
 _Format_:  {id}:{dim_unit}:{constraint}:{quantity}:{size1}x{size2}x{size3}:{weight}
 
+constraint = position_constraint + rotation_constraint
+
+<pre>
+position constraint
+
+0     :  anywhere
+100   :  bottom only
+200   :  top only
+
+rotation constraint
+
+0     :  Any
+1     :  Length axis only
+2     :  Width axis only
+3     :  Height axis only
+7     :  No rotation allowed
+</pre>
+
 ## Output
 
 _Command Line_: packit4me2 -b 0:ft:1:3x3 -i a:ft:0:4:1x2 -s b
