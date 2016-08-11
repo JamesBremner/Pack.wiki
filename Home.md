@@ -40,6 +40,8 @@ rotation constraint
 
 ## Output
 
+The details of the pack are output in JSON ( see below ) and STL.  The STL is intended to be viewed with a specialized STL-Viewer ( https://github.com/JamesBremner/STL-Viewer ) which animates the packing when the mousewheel is rotated.
+
 _Command Line_: packit4me2 -b 0:ft:1:3x3 -i a:ft:0:4:1x2 -s b
 
 _Output_:
